@@ -1,0 +1,25 @@
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.endpoint == 'disease_detection' %}active{% endif %}" href="{{ url_for('disease_detection') }}">
+                            <i class="fas fa-search me-1"></i> Disease Detection
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.endpoint == 'fertilizer_calculator' %}active{% endif %}" href="{{ url_for('fertilizer_calculator') }}">
+                            <i class="fas fa-calculator me-1"></i> Fertilizer Calculator
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.endpoint == 'forum' %}active{% endif %}" href="{{ url_for('forum') }}">
+                            <i class="fas fa-comments me-1"></i> Community Forum
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.endpoint == 'contact' %}active{% endif %}" href="{{ url_for('contact') }}">
+                            <i class="fas fa-envelope me-1"></i> Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link {% if request.endpoint == 'chatbot' %}active{% endif %}" href="{{ url_for('chatbot') }}">
+                            <i class="fas fa-robot me-1"></i> Smart Chatbot
+                        </a>
+                    </li>
